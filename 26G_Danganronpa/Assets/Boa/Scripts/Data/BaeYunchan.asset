@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48ba2e56ddc90104ab91bd8fbebdbad9, type: 3}
+  m_Name: BaeYunchan
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  NPC_name: "\uBC30\uC724\uCC2C"
+  emotion:
+  - {fileID: 21300000, guid: 57b9586b3aa233d49975861b43ba46ad, type: 3}
+  - {fileID: 21300000, guid: 7a0f92fa582bfba4c87400d9be56172e, type: 3}
+  - {fileID: 21300000, guid: 0ab584792d807524eaec78cf3e0eb777, type: 3}
+  - {fileID: 21300000, guid: fc99f6caba9289f49a51a3842258d270, type: 3}
+  - {fileID: 21300000, guid: fbbbc98e18e309d4ba3da37ed909fb73, type: 3}
