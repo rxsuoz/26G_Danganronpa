@@ -124,7 +124,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -190,12 +190,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_0"
       rect:
         serializedVersion: 2
-        x: 2
+        x: 0
         y: 128
-        width: 26
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -212,12 +212,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_1"
       rect:
         serializedVersion: 2
-        x: 2
-        y: 96
-        width: 26
+        x: 32
+        y: 128
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -234,12 +234,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_2"
       rect:
         serializedVersion: 2
-        x: 34
+        x: 64
         y: 128
-        width: 26
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -256,12 +256,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_3"
       rect:
         serializedVersion: 2
-        x: 34
-        y: 96
-        width: 26
+        x: 96
+        y: 128
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -278,12 +278,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_4"
       rect:
         serializedVersion: 2
-        x: 66
+        x: 128
         y: 128
-        width: 26
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -300,12 +300,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_5"
       rect:
         serializedVersion: 2
-        x: 66
-        y: 95
-        width: 26
-        height: 33
+        x: 160
+        y: 128
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -322,12 +322,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_6"
       rect:
         serializedVersion: 2
-        x: 98
-        y: 128
-        width: 26
+        x: 0
+        y: 96
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -344,12 +344,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_7"
       rect:
         serializedVersion: 2
-        x: 98
-        y: 95
-        width: 26
-        height: 33
+        x: 32
+        y: 96
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -366,12 +366,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_8"
       rect:
         serializedVersion: 2
-        x: 130
-        y: 128
-        width: 26
+        x: 64
+        y: 96
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -388,12 +388,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_9"
       rect:
         serializedVersion: 2
-        x: 130
-        y: 95
-        width: 26
-        height: 33
+        x: 96
+        y: 96
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -410,12 +410,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_10"
       rect:
         serializedVersion: 2
-        x: 162
-        y: 128
-        width: 26
+        x: 128
+        y: 96
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -432,12 +432,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_11"
       rect:
         serializedVersion: 2
-        x: 162
-        y: 95
-        width: 26
-        height: 33
+        x: 160
+        y: 96
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -454,12 +454,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_12"
       rect:
         serializedVersion: 2
-        x: 2
-        y: 63
-        width: 26
-        height: 33
+        x: 0
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -476,12 +476,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_13"
       rect:
         serializedVersion: 2
-        x: 2
-        y: 32
-        width: 26
+        x: 32
+        y: 64
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -498,12 +498,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_14"
       rect:
         serializedVersion: 2
-        x: 34
-        y: 63
-        width: 26
-        height: 33
+        x: 64
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -520,12 +520,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_15"
       rect:
         serializedVersion: 2
-        x: 34
-        y: 32
-        width: 26
+        x: 96
+        y: 64
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -542,12 +542,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_16"
       rect:
         serializedVersion: 2
-        x: 66
-        y: 63
-        width: 26
-        height: 33
+        x: 128
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -564,12 +564,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_17"
       rect:
         serializedVersion: 2
-        x: 66
-        y: 32
-        width: 26
+        x: 160
+        y: 64
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -586,12 +586,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_18"
       rect:
         serializedVersion: 2
-        x: 98
-        y: 64
-        width: 26
+        x: 0
+        y: 32
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -608,12 +608,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_19"
       rect:
         serializedVersion: 2
-        x: 98
+        x: 32
         y: 32
-        width: 26
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -630,12 +630,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_20"
       rect:
         serializedVersion: 2
-        x: 130
-        y: 64
-        width: 26
+        x: 64
+        y: 32
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -652,12 +652,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_21"
       rect:
         serializedVersion: 2
-        x: 130
+        x: 96
         y: 32
-        width: 26
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -674,12 +674,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_22"
       rect:
         serializedVersion: 2
-        x: 162
-        y: 64
-        width: 26
+        x: 128
+        y: 32
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -696,12 +696,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_23"
       rect:
         serializedVersion: 2
-        x: 162
-        y: 31
-        width: 26
-        height: 33
+        x: 160
+        y: 32
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -718,12 +718,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_24"
       rect:
         serializedVersion: 2
-        x: 2
+        x: 0
         y: 0
-        width: 26
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -740,12 +740,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_25"
       rect:
         serializedVersion: 2
-        x: 34
+        x: 32
         y: 0
-        width: 26
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -762,12 +762,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_26"
       rect:
         serializedVersion: 2
-        x: 66
+        x: 64
         y: 0
-        width: 26
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -784,12 +784,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_27"
       rect:
         serializedVersion: 2
-        x: 98
+        x: 96
         y: 0
-        width: 26
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -806,12 +806,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_28"
       rect:
         serializedVersion: 2
-        x: 130
+        x: 128
         y: 0
-        width: 26
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -828,12 +828,12 @@ TextureImporter:
       name: "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_29"
       rect:
         serializedVersion: 2
-        x: 162
+        x: 160
         y: 0
-        width: 26
+        width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -850,7 +850,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 6b052bcd4b033194a98141d606ab8511
     internalID: 0
     vertices: []
     indices: 
@@ -858,7 +858,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_0": 4755612158624274080
       "\uAE40\uCEF4\uAC8C_\uD6C4_\uC774\uB3D9_1": -5650720964909766831
