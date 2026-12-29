@@ -40,6 +40,9 @@ public class StoryManager : MonoBehaviour
     private int storylineIndexnumber;
     public string Nowexpression;
 
+    public float TextSpeed = 1f;
+    public bool isSkip = false;
+
     private void Start()
     {
         if (instance == null)
@@ -52,8 +55,10 @@ public class StoryManager : MonoBehaviour
             Destroy(gameObject);
         }
             StoryIndexReset();
-
+        QualitySettings.vSyncCount = 0;
+        Application.targetFrameRate = 60;
         StartCoroutine(LoadStory());
+        MaxText = "로딩중 . . .";
     }
 
     public void StoryIndexReset()
@@ -91,13 +96,17 @@ public class StoryManager : MonoBehaviour
             Debug.Log("시트 이름: " + response.sheet);
             Debug.Log("총 대사 수: " + response.count);
         }
-        StoryStart();
+        if (storyLines != null)
+        {
+            StoryStart();
+        }
     }
 
     public void StoryStart()
     {
         StopAllCoroutines();
         EmotionController.Instance.SetNpcReset();
+
         MaxText = storyLines[storylineIndexnumber].dialogue;
        // Debug.Log($"{MaxText}");
         Debug.Log($"{storyLines[storylineIndexnumber].dialogue}");
@@ -118,10 +127,13 @@ public class StoryManager : MonoBehaviour
 
     public void Update()
     {
-        if (dialogueText.text == MaxText && Mouse.current.leftButton.wasPressedThisFrame)
+        if (dialogueText.text == MaxText)
         {
-            storylineIndexnumber++;
-            StoryStart();
+            if (isSkip || Mouse.current.leftButton.wasPressedThisFrame)
+            {
+                storylineIndexnumber++;
+                StoryStart();
+            }
         }
         else if (Mouse.current.leftButton.wasPressedThisFrame)
         {
@@ -144,7 +156,8 @@ public class StoryManager : MonoBehaviour
             }
 
             dialogueText.text += c;
-            yield return new WaitForSeconds(0.1f);
+            new WaitForSeconds(TextSpeed);
+            yield return null; 
         }
     }
 }

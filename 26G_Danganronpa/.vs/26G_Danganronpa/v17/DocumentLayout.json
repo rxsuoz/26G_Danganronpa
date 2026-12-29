@@ -5,6 +5,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{E17F4365-8BE9-B90D-5535-DAA8FC57E0B6}|Assembly-CSharp.csproj|c:\\unityengine\\26g_danganronpa\\26g_danganronpa\\assets\\boa\\scripts\\storymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E17F4365-8BE9-B90D-5535-DAA8FC57E0B6}|Assembly-CSharp.csproj|solutionrelative:assets\\boa\\scripts\\storymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E17F4365-8BE9-B90D-5535-DAA8FC57E0B6}|Assembly-CSharp.csproj|c:\\unityengine\\26g_danganronpa\\26g_danganronpa\\assets\\boa\\scripts\\skip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E17F4365-8BE9-B90D-5535-DAA8FC57E0B6}|Assembly-CSharp.csproj|solutionrelative:assets\\boa\\scripts\\skip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +18,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Skip.cs",
+              "DocumentMoniker": "C:\\UnityEngine\\26G_Danganronpa\\26G_Danganronpa\\Assets\\Boa\\Scripts\\Skip.cs",
+              "RelativeDocumentMoniker": "Assets\\Boa\\Scripts\\Skip.cs",
+              "ToolTip": "C:\\UnityEngine\\26G_Danganronpa\\26G_Danganronpa\\Assets\\Boa\\Scripts\\Skip.cs",
+              "RelativeToolTip": "Assets\\Boa\\Scripts\\Skip.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T02:06:50.469Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +41,7 @@
               "RelativeDocumentMoniker": "Assets\\Boa\\Scripts\\StoryManager.cs",
               "ToolTip": "C:\\UnityEngine\\26G_Danganronpa\\26G_Danganronpa\\Assets\\Boa\\Scripts\\StoryManager.cs",
               "RelativeToolTip": "Assets\\Boa\\Scripts\\StoryManager.cs",
-              "ViewState": "AgIAAFkAAAAAAAAAAAD4v2UAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAIwCoAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-27T10:37:22.391Z",
               "EditorCaption": ""

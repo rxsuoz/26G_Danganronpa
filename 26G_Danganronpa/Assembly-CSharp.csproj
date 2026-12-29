@@ -62,6 +62,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\nearest00\Script\PlayerMove.cs" />
+    <Compile Include="Assets\Boa\Scripts\Skip.cs" />
     <Compile Include="Assets\Boa\Scripts\CharacterData.cs" />
     <Compile Include="Assets\Boa\Scripts\EmotionController.cs" />
     <Compile Include="Assets\Boa\Scripts\StoryManager.cs" />
