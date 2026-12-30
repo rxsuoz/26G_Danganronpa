@@ -5,6 +5,8 @@ using System.Collections;
 
 public class PlayerMove : MonoBehaviour
 {
+    public Animator anim;
+
     public float moveSpeed = 5f;
 
     private bool isMoving;
@@ -17,52 +19,60 @@ public class PlayerMove : MonoBehaviour
 
     void Update()
     {
-        if (isMoving) return;
-
         if (Keyboard.current == null) return;
 
-        Vector3 direction = Vector3.zero;
-
-        if (Keyboard.current.wKey.wasPressedThisFrame ||
-            Keyboard.current.wKey.isPressed)
+        // 이동 중이 아닐 때만 다음 이동 입력 처리
+        if (!isMoving)
         {
-            direction = Vector3.up;
+            Vector3 direction = Vector3.zero;
+
+            if (Keyboard.current.wKey.isPressed)
+                direction = Vector3.up;
+
+            else if (Keyboard.current.sKey.isPressed)
+                direction = Vector3.down;
+
+            else if (Keyboard.current.aKey.isPressed)
+                direction = Vector3.left;
+
+            else if (Keyboard.current.dKey.isPressed)
+                direction = Vector3.right;
+
+            if (direction != Vector3.zero)
+            {
+                if (direction.y > 0)
+                    anim.SetInteger("Side", 2);
+                else if (direction.y < 0)
+                    anim.SetInteger("Side", 0);
+                else if (direction.x < 0)
+                    anim.SetInteger("Side", 3);
+                else if (direction.x > 0)
+                    anim.SetInteger("Side", 1);
+
+                Vector3 currentPos = new Vector3(
+                    Mathf.Round(transform.position.x),
+                    Mathf.Round(transform.position.y),
+                    0
+                );
+
+                Vector3 targetPos = currentPos + direction;
+
+                if (!GridManager.instance.IsWall(targetPos))
+                {
+                    targetPosition = targetPos;
+                    StartCoroutine(Move());
+                }
+            }
         }
-        else if (Keyboard.current.sKey.wasPressedThisFrame ||
-                 Keyboard.current.sKey.isPressed)
-        {
-            direction = Vector3.down;
-        }
-        else if (Keyboard.current.aKey.wasPressedThisFrame ||
-                 Keyboard.current.aKey.isPressed)
-        {
-            direction = Vector3.left;
-        }
-        else if (Keyboard.current.dKey.wasPressedThisFrame ||
-                 Keyboard.current.dKey.isPressed)
-        {
-            direction = Vector3.right;
-        }
 
-        if (direction == Vector3.zero) return;
+        // 키를 누르고 있는 동안 걷기 애니메이션 유지
+        bool isKeyPressed =
+            Keyboard.current.wKey.isPressed ||
+            Keyboard.current.sKey.isPressed ||
+            Keyboard.current.aKey.isPressed ||
+            Keyboard.current.dKey.isPressed;
 
-        // 현재 위치를 그리드 좌표로 보정
-        Vector3 currentPos = new Vector3(
-            Mathf.Round(transform.position.x),
-            Mathf.Round(transform.position.y),
-            0
-        );
-
-        // 다음 이동 위치 계산
-        Vector3 targetPos = currentPos + direction;
-
-        // 벽 검사
-        if (GridManager.instance.IsWall(targetPos))
-            return;
-
-        targetPosition = targetPos;
-
-        StartCoroutine(Move());
+        anim.SetBool("isWalking", isKeyPressed);
     }
 
     IEnumerator Move()
@@ -80,7 +90,6 @@ public class PlayerMove : MonoBehaviour
             yield return null;
         }
 
-        // 최종 위치 보정
         transform.position = new Vector3(
             Mathf.Round(targetPosition.x),
             Mathf.Round(targetPosition.y),

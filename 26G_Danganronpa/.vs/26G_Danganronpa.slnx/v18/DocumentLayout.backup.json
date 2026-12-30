@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Jinni\\Desktop\\26G_Danganronpa\\26G_Danganronpa\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jinni\\desktop\\26g_danganronpa\\26g_danganronpa\\assets\\nearest00\\script\\playermove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\nearest00\\script\\playermove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jinni\\desktop\\26g_danganronpa\\26g_danganronpa\\assets\\nearest00\\script\\gridmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\nearest00\\script\\gridmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Jinni\\Desktop\\26G_Danganronpa\\26G_Danganronpa\\Assets\\nearest00\\Script\\PlayerMove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\nearest00\\Script\\PlayerMove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +23,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "GridManager.cs",
+              "DocumentMoniker": "C:\\Users\\Jinni\\Desktop\\26G_Danganronpa\\26G_Danganronpa\\Assets\\nearest00\\Script\\GridManager.cs",
+              "RelativeDocumentMoniker": "Assets\\nearest00\\Script\\GridManager.cs",
+              "ToolTip": "C:\\Users\\Jinni\\Desktop\\26G_Danganronpa\\26G_Danganronpa\\Assets\\nearest00\\Script\\GridManager.cs",
+              "RelativeToolTip": "Assets\\nearest00\\Script\\GridManager.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T02:41:37.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "PlayerMove.cs",
               "DocumentMoniker": "C:\\Users\\Jinni\\Desktop\\26G_Danganronpa\\26G_Danganronpa\\Assets\\nearest00\\Script\\PlayerMove.cs",
               "RelativeDocumentMoniker": "Assets\\nearest00\\Script\\PlayerMove.cs",
               "ToolTip": "C:\\Users\\Jinni\\Desktop\\26G_Danganronpa\\26G_Danganronpa\\Assets\\nearest00\\Script\\PlayerMove.cs",
               "RelativeToolTip": "Assets\\nearest00\\Script\\PlayerMove.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwDsAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-27T02:28:03.744Z",
+              "WhenOpened": "2026-12-29T02:30:07.247Z",
               "EditorCaption": ""
             }
           ]

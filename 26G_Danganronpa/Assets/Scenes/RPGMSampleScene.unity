@@ -829,6 +829,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 326f4f806ee57684894a9458be0ba53d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMove
+  anim: {fileID: 1840816362}
   moveSpeed: 5
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
